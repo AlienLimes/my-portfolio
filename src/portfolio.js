@@ -21,7 +21,7 @@ export const projects = [
     image: "https://picsum.photos/seed/port2/400/300",
   },
   {
-    title: "Project Three sample pic", // <-- Add this new one
+    title: "Project Three sample pic", 
     description: "A short description of your third project.",
     link: "https://github.com/yourusername/project-three",
     image: "https://picsum.photos/seed/port3/400/300",
