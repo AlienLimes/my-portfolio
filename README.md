@@ -1,16 +1,38 @@
-# React + Vite
+# Kriszti's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+alienlimes.github.io/my-portfolio
 
-Currently, two official plugins are available:
+This is my personal portfolio website, built to showcase my  projects and university and intership experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Structure
 
-## React Compiler
+    ├── .github
+    │   └── workflows
+    │       └── deploy.yml
+    ├── public
+    ├── src
+    │   ├── assets
+    │   ├── components
+    │   │   ├── Contact.jsx
+    │   │   ├── Hero.jsx
+    │   │   ├── Navbar.jsx
+    │   │   └── TerminalLoader.jsx
+    │   ├── App.jsx
+    │   ├── index.css
+    │   ├── main.jsx
+    │   └── portfolio.js
+    ├── index.html
+    ├── package.json
+    ├── vite.config.js
+    └── README.md
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Contact
 
-## Expanding the Oxlint configuration
+To get in touch, you can find me on [LinkedIn](https://linkedin.com/in/yourusername) or [GitHub](https://github.com/AlienLimes).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Resources
+
+  * Built with React and Vite.
+  * Styled with Tailwind CSS.
+  * Icons from Lucide React and React Icons.
+  * Deployed via GitHub Pages.
