@@ -1,3 +1,5 @@
+import aquariumImage from './assets/aquarium.jpg' 
+
 export const profile = {
   name: "Krisztina Molnar",
   tagline: "Third year SETU Creative computing student",
@@ -7,10 +9,10 @@ export const profile = {
 
 export const projects = [
   {
-    title: "Project One sample pic",
-    description: "One-line description of what it does.",
-    link: "https://github.com/yourusername/project-one",
-    image: "https://picsum.photos/seed/port1/400/300",
+    title: "Aquarium Tracker",
+    description: "This app helps replace manual tracking with digital recording, keeping your aquarium organised, environment friendly, and easy to manage.",
+    link: "https://assignment-one-eswc.onrender.com",
+     image: aquariumImage,
   },
   {
     title: "Project Two sample pic",
@@ -28,6 +30,6 @@ export const projects = [
 
 export const socials = [
   { name: 'GitHub', url: 'https://github.com/AlienLimes', icon: 'Github' },
-  { name: 'LinkedIn', url: 'https://linkedin.com/in/yourusername', icon: 'Linkedin' },
-  { name: 'Email', url: 'mailto:your@email.com', icon: 'Mail' },
+  { name: 'LinkedIn', url: 'https://linkedin.com/in/krisztina-molnar-setu', icon: 'Linkedin' },
+  
 ];
