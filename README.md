@@ -1,8 +1,8 @@
-# Kriszti's Portfolio
+# Portfolio
 
 alienlimes.github.io/my-portfolio
 
-This is my personal portfolio website, built to showcase my  projects and university and intership experience.
+This is my personal portfolio website, built to showcase my projects and university and intership experience.
 
 ## Structure
 
@@ -28,7 +28,7 @@ This is my personal portfolio website, built to showcase my  projects and univer
 
 ## Contact
 
-To get in touch, you can find me on [LinkedIn](https://linkedin.com/in/yourusername) or [GitHub](https://github.com/AlienLimes).
+To get in touch, you can find me on [LinkedIn](https://linkedin.com/in/krisztina-molnar-setu) or [GitHub](https://github.com/AlienLimes).
 
 ## Resources
 
