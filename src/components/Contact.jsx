@@ -52,7 +52,7 @@ export default function Contact() {
 
         {/* A little handwritten note inside the card */}
         <div className="absolute -bottom-6 -right-4 text-rose-400/60 font-serif italic text-xl rotate-6 pointer-events-none">
-          P.S. Let's build something cool!
+          P.S. Lifelong learner at heart.
         </div>
 
       </div>

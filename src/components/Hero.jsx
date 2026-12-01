@@ -17,7 +17,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center px-6 pt-16">
+    <section className="relative min-h-screen flex flex-col items-center justify-center px-6 pt-36">
       
       {/* Decorative  Tape (Top Left) */}
       <div className="absolute top-24 left-10 md:left-32 w-32 h-10 bg-sky-200/50 -rotate-12 shadow-sm border border-sky-300/30 backdrop-blur-sm z-20"></div>

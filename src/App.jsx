@@ -27,11 +27,12 @@ function App() {
 
         <main className="max-w-7xl mx-auto px-6 py-24">
           
+    
           {/* ABOUT SECTION: Structured Profile Card */}
           <section id="about" className="mb-32 relative max-w-3xl mx-auto pt-8">
             
             {/* The Binder Clip Decor */}
-            <div className="absolute -top-2 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center">
+            <div className="absolute -top-2 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center">
               <div className="w-10 h-6 border-4 border-stone-400 rounded-t-md bg-transparent"></div>
               <div className="w-14 h-8 bg-stone-300 rounded-sm shadow-sm border border-stone-400 -mt-2"></div>
             </div>
@@ -39,76 +40,88 @@ function App() {
             {/*  Tape Decor (Top Right) */}
             <div className="absolute -top-4 right-12 w-24 h-8 bg-emerald-100/60 -rotate-12 shadow-sm border border-emerald-200/50 backdrop-blur-sm z-20"></div>
 
-            {/* The Paper */}
-            <div className="bg-[#fdfbf7] p-8 md:p-12 shadow-md border border-stone-200 rounded-sm relative">
+            {/* The Paper Stack Container */}
+            <div className="relative">
               
-              {/* Profile Header */}
-              <div className="flex flex-col md:flex-row items-center md:items-start gap-6 mb-10 border-b-2 border-dashed border-stone-200 pb-8">
+              {/* Back Paper 1 (Rotated left) */}
+              <div className="absolute inset-0 bg-[#f4f2ec] border border-stone-200 rounded-sm rotate-[-1.5deg] shadow-sm"></div>
+              
+              {/* Back Paper 2 (Rotated right) */}
+              <div className="absolute inset-0 bg-[#faf9f6] border border-stone-200 rounded-sm rotate-[1deg] shadow-sm"></div>
+
+              {/* The Main Paper (On top) */}
+              <div className="bg-[#fdfbf7] p-8 md:p-12 shadow-md border border-stone-200 rounded-sm relative z-10">
                 
-                {/* profile picture*/}
-                <div className="w-28 h-28 shrink-0 rounded-full border-4 border-rose-200 shadow-md overflow-hidden bg-[#f3e5d8] flex items-center justify-center relative">
-                  <img 
-                    src={profilePic} 
-                    alt="Profile" 
-                    className="w-full h-full object-cover relative z-10"
-                  />
+                {/* Profile Header */}
+                <div className="flex flex-col md:flex-row items-center md:items-start gap-6 mb-10 border-b-2 border-dashed border-stone-200 pb-8">
+                  
+                  {/* profile picture */}
+                  <div className="w-28 h-28 shrink-0 rounded-full border-4 border-rose-200 shadow-md overflow-hidden bg-[#f3e5d8] flex items-center justify-center relative">
+                    <img 
+                      src={profilePic} 
+                      alt="Profile" 
+                      className="w-full h-full object-cover relative z-10"
+                    />
+                  </div>
+                  
+                  {/* Name and Title */}
+                  <div className="text-center md:text-left pt-2">
+                    <h1 className="text-4xl font-serif font-bold text-stone-900 mb-3">
+                      {profile.name}
+                    </h1>
+                    <span className="inline-block bg-[#f3e5d8] text-stone-800 text-xs font-mono tracking-widest uppercase px-3 py-1.5 rounded-sm shadow-sm border border-stone-200">
+                      {profile.tagline}
+                    </span>
+                  </div>
                 </div>
-                
-                {/* Name and Title */}
-                <div className="text-center md:text-left pt-2">
-                  <h1 className="text-4xl font-serif font-bold text-stone-900 mb-3">
-                    {profile.name}
-                  </h1>
-                  <span className="inline-block bg-[#f3e5d8] text-stone-800 text-xs font-mono tracking-widest uppercase px-3 py-1.5 rounded-sm shadow-sm border border-stone-200">
-                    {profile.tagline}
-                  </span>
+
+                {/* Info List */}
+                <div className="space-y-4 max-w-xl mx-auto md:mx-0">
+                  <div className="flex items-start gap-4">
+                    <GraduationCap className="w-5 h-5 text-rose-400 mt-0.5 shrink-0" />
+                    <div className="flex flex-col md:flex-row md:gap-8">
+                      <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Education</span>
+                      <span className="text-stone-700">South East Technological University</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <Briefcase className="w-5 h-5 text-emerald-400 mt-0.5 shrink-0" />
+                    <div className="flex flex-col md:flex-row md:gap-8">
+                      <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Focus</span>
+                      <span className="text-stone-700">Frontend Development & UI Design</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <MapPin className="w-5 h-5 text-sky-400 mt-0.5 shrink-0" />
+                    <div className="flex flex-col md:flex-row md:gap-8">
+                      <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Location</span>
+                      <span className="text-stone-700">Waterford, Ireland</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <Heart className="w-5 h-5 text-amber-400 mt-0.5 shrink-0" />
+                    <div className="flex flex-col md:flex-row md:gap-8">
+                      <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Likes</span>
+                      <span className="text-stone-700">Learning, coffee, movies, exploring new tech</span>
+                    </div>
+                  </div>
                 </div>
+
+                {/* A short bio */}
+                <div className="mt-12 pt-8 border-t-2 border-dashed border-stone-200">
+                  <p className="text-lg font-serif leading-relaxed text-stone-600 italic">
+                    {profile.about}
+                  </p>
+                </div>
+
               </div>
-
-                           {/* Info List */}
-              <div className="space-y-4 max-w-xl mx-auto md:mx-0">
-                <div className="flex items-start gap-4">
-                  <GraduationCap className="w-5 h-5 text-rose-400 mt-0.5 shrink-0" />
-                  <div className="flex flex-col md:flex-row md:gap-8">
-                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Education</span>
-                    <span className="text-stone-700">South East Technological University</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <Briefcase className="w-5 h-5 text-emerald-400 mt-0.5 shrink-0" />
-                  <div className="flex flex-col md:flex-row md:gap-8">
-                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Focus</span>
-                    <span className="text-stone-700">Frontend Development & UI Design</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <MapPin className="w-5 h-5 text-sky-400 mt-0.5 shrink-0" />
-                  <div className="flex flex-col md:flex-row md:gap-8">
-                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Location</span>
-                    <span className="text-stone-700">Waterford, Ireland</span>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <Heart className="w-5 h-5 text-amber-400 mt-0.5 shrink-0" />
-                  <div className="flex flex-col md:flex-row md:gap-8">
-                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Likes</span>
-                    <span className="text-stone-700">Learning, coffee, movies, exploring new tech</span>
-                  </div>
-                </div>
-              </div>
-
-              {/* A short bio paragraph below the list */}
-              <div className="mt-12 pt-8 border-t-2 border-dashed border-stone-200">
-                <p className="text-lg font-serif leading-relaxed text-stone-600 italic">
-                  {profile.about}
-                </p>
-              </div>
-
             </div>
           </section>
+
+
 
           
                           {/* PROJECTS SECTION: The Hanging String */}
