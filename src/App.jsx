@@ -1,3 +1,4 @@
+import { GraduationCap, Briefcase, MapPin, Heart } from 'lucide-react'
 import { useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
@@ -33,8 +34,10 @@ function App() {
 
         <main className="max-w-7xl mx-auto px-6 py-24">
           
-          {/* ABOUT SECTION: Styled as a piece of paper with a binder clip */}
-          <section id="about" className="mb-32 relative max-w-2xl mx-auto pt-8">
+      
+
+          {/* ABOUT SECTION: Structured Profile Card */}
+          <section id="about" className="mb-32 relative max-w-3xl mx-auto pt-8">
             
             {/* The Binder Clip Decor */}
             <div className="absolute -top-2 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center">
@@ -42,21 +45,79 @@ function App() {
               <div className="w-14 h-8 bg-stone-300 rounded-sm shadow-sm border border-stone-400 -mt-2"></div>
             </div>
 
-            {/* The Paper */}
-            <div className="bg-white p-10 md:p-14 shadow-md border border-stone-200 rounded-sm relative">
-              {/* Tape Decor */}
-              <div className="absolute -top-3 right-8 w-24 h-8 bg-yellow-100/60 -rotate-6 shadow-sm border border-yellow-200/50 backdrop-blur-sm"></div>
+            {/* Washi Tape Decor (Top Right) */}
+            <div className="absolute -top-4 right-12 w-24 h-8 bg-emerald-100/60 -rotate-12 shadow-sm border border-emerald-200/50 backdrop-blur-sm z-20"></div>
 
-              <h2 className="text-sm font-bold tracking-widest uppercase text-stone-400 mb-6 text-center">About Me</h2>
+            {/* The Paper */}
+            <div className="bg-[#fdfbf7] p-8 md:p-12 shadow-md border border-stone-200 rounded-sm relative">
               
-              <p className="text-xl md:text-2xl font-serif leading-relaxed text-stone-700 text-center italic">
-                "{profile.about}"
-              </p>
+              {/* Profile Header */}
+              <div className="flex flex-col md:flex-row items-center md:items-start gap-6 mb-10 border-b-2 border-dashed border-stone-200 pb-8">
+                {/* Profile Image */}
+                <div className="w-28 h-28 shrink-0 rounded-full border-4 border-white shadow-sm overflow-hidden bg-stone-100 flex items-center justify-center">
+                  {/* Replace the src with your actual image later */}
+                  <img 
+                    src="https://api.dicebear.com/7.x/notionists/svg?seed=Kriszti" 
+                    alt="Profile" 
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                
+                {/* Name and Title */}
+                <div className="text-center md:text-left pt-2">
+                  <h1 className="text-4xl font-serif font-bold text-stone-900 mb-3">
+                    {profile.name}
+                  </h1>
+                  <span className="inline-block bg-stone-800 text-stone-100 text-xs font-mono tracking-widest uppercase px-3 py-1.5 rounded-sm">
+                    {profile.tagline}
+                  </span>
+                </div>
+              </div>
+
+              {/* Info List */}
+              <div className="space-y-4 max-w-xl mx-auto md:mx-0">
+                <div className="flex items-start gap-4">
+                  <GraduationCap className="w-5 h-5 text-stone-400 mt-0.5 shrink-0" />
+                  <div className="flex flex-col md:flex-row md:gap-8">
+                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Education</span>
+                    <span className="text-stone-700">South East Technological University</span>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <Briefcase className="w-5 h-5 text-stone-400 mt-0.5 shrink-0" />
+                  <div className="flex flex-col md:flex-row md:gap-8">
+                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Focus</span>
+                    <span className="text-stone-700">Frontend Development & UI Design</span>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <MapPin className="w-5 h-5 text-stone-400 mt-0.5 shrink-0" />
+                  <div className="flex flex-col md:flex-row md:gap-8">
+                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Location</span>
+                    <span className="text-stone-700">Waterford, Ireland</span>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <Heart className="w-5 h-5 text-stone-400 mt-0.5 shrink-0" />
+                  <div className="flex flex-col md:flex-row md:gap-8">
+                    <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Likes</span>
+                    <span className="text-stone-700">Learning, coffee, movies, exploring new tech</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* A short bio paragraph below the list */}
+              <div className="mt-12 pt-8 border-t-2 border-dashed border-stone-200">
+                <p className="text-lg font-serif leading-relaxed text-stone-600 italic">
+                  {profile.about}
+                </p>
+              </div>
+
             </div>
           </section>
-
-
-
 
 
 

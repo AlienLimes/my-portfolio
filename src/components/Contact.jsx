@@ -53,7 +53,7 @@ export default function Contact() {
         </div>
 
         <p className="text-xs text-stone-400">
-          &copy; {new Date().getFullYear()} {profile.name}. All rights reserved.
+          &copy; {new Date().getFullYear()} {profile.name}. 
         </p>
 
       </div>
