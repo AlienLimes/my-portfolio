@@ -51,11 +51,16 @@ export default function Hero() {
         {/* The Interactive Star Section */}
         <div className="relative flex flex-col items-center mb-16 h-48">
           
+
+
+
           {/* Speech Bubble */}
-          <div className={`absolute -top-12 bg-stone-800 text-stone-100 px-6 py-3 rounded-2xl shadow-lg font-serif italic text-sm md:text-base transition-all duration-300 z-30 whitespace-nowrap ${isBubbleOpen ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-4 scale-95 pointer-events-none'}`}>
+         
+          <div className={`absolute -top-14 bg-stone-800 text-stone-100 px-6 py-3 rounded-2xl shadow-lg font-serif text-base md:text-lg transition-all duration-300 z-30 whitespace-nowrap ${isBubbleOpen ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-4 scale-95 pointer-events-none'}`}>
             Welcome to my page! ✨
             <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-stone-800 rotate-45"></div>
           </div>
+
 
           {/* The Spinning Star Button */}
           <button 

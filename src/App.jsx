@@ -1,4 +1,4 @@
-import { GraduationCap, Briefcase, MapPin, Heart } from 'lucide-react'
+import { GraduationCap, Code2, MapPin, Heart, Terminal } from 'lucide-react'
 import { useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
@@ -76,6 +76,8 @@ function App() {
                 </div>
 
                 {/* Info List */}
+
+                {/* education */}
                 <div className="space-y-4 max-w-xl mx-auto md:mx-0">
                   <div className="flex items-start gap-4">
                     <GraduationCap className="w-5 h-5 text-rose-400 mt-0.5 shrink-0" />
@@ -84,15 +86,26 @@ function App() {
                       <span className="text-stone-700">South East Technological University</span>
                     </div>
                   </div>
+                   
+                   {/* internships */}
+                                       <div className="flex items-start gap-4">
+                    <Code2 className="w-5 h-5 text-indigo-400 mt-0.5 shrink-0" />
+                    <div className="flex flex-col md:flex-row md:gap-8">
+                      <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Internship</span>
+                      <span className="text-stone-700">Walton Institute</span>
+                    </div>
+                  </div>
 
+                   {/* focus */}
                   <div className="flex items-start gap-4">
-                    <Briefcase className="w-5 h-5 text-emerald-400 mt-0.5 shrink-0" />
+                    <Terminal className="w-5 h-5 text-emerald-400 mt-0.5 shrink-0" />
                     <div className="flex flex-col md:flex-row md:gap-8">
                       <span className="w-24 text-sm font-bold text-stone-500 uppercase tracking-wider">Focus</span>
                       <span className="text-stone-700">Frontend Development & UI Design</span>
                     </div>
                   </div>
 
+                     {/* location */}
                   <div className="flex items-start gap-4">
                     <MapPin className="w-5 h-5 text-sky-400 mt-0.5 shrink-0" />
                     <div className="flex flex-col md:flex-row md:gap-8">
@@ -101,6 +114,8 @@ function App() {
                     </div>
                   </div>
 
+
+                  {/* likes */}
                   <div className="flex items-start gap-4">
                     <Heart className="w-5 h-5 text-amber-400 mt-0.5 shrink-0" />
                     <div className="flex flex-col md:flex-row md:gap-8">
