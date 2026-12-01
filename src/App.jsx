@@ -90,8 +90,13 @@ function App() {
                     {/* The Polaroid Card */}
                     <div className="bg-white p-3 pb-6 shadow-[0_8px_15px_-8px_rgba(0,0,0,0.15)] border border-stone-200 transform transition-transform duration-300 hover:scale-105 hover:-rotate-1">
                       
-                      <div className="w-full h-32 bg-stone-100 rounded-sm mb-3 flex items-center justify-center border border-stone-200">
-                         <span className="text-stone-400 text-xs font-mono">Project Image</span>
+                           {/* the image                 */}
+                      <div className="w-full h-32 bg-stone-100 rounded-sm mb-3 border border-stone-200 overflow-hidden">
+                        <img 
+                          src={project.image} 
+                          alt={project.title} 
+                          className="w-full h-full object-cover"
+                        />
                       </div>
 
                       <h3 className="text-base font-serif font-bold text-stone-900 mb-1">{project.title}</h3>

@@ -7,19 +7,22 @@ export const profile = {
 
 export const projects = [
   {
-    title: "Project One",
+    title: "Project One sample pic",
     description: "One-line description of what it does.",
     link: "https://github.com/yourusername/project-one",
+    image: "https://picsum.photos/seed/port1/400/300",
   },
   {
-    title: "Project Two",
+    title: "Project Two sample pic",
     description: "One-line description of what it does.",
     link: "https://github.com/yourusername/project-two",
+    image: "https://picsum.photos/seed/port2/400/300",
   },
   {
-    title: "Project Three", // <-- Add this new one
+    title: "Project Three sample pic", // <-- Add this new one
     description: "A short description of your third project.",
     link: "https://github.com/yourusername/project-three",
+    image: "https://picsum.photos/seed/port3/400/300",
   },
 ];
 
